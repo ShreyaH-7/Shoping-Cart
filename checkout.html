@@ -1,0 +1,111 @@
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout - SHOP</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<input type="checkbox" id="menutoggle" hidden>
+<header class="navbar">
+    <label for="menutoggle">
+        <img src="images/primary-img/menu_24dp_000000.svg" width="25">
+    </label>
+    <a href="index.html" class="logo">SHOP</a>
+    <a href="cart.html">
+        <img src="images/primary-img/shopping_cart_24dpgoo_000000.svg" width="25">
+    </a>
+</header>
+<div class="sidebar">
+  <a href="listPage/menOuterwear.html">Men's Outwear</a>
+  <a href="listPage/menOuterwear.html">Ladies Outwear</a>
+  <a href="listPage/menOuterwear.html">Men's T-shirts</a>
+  <a href="listPage/menOuterwear.html">Ladies T-shirts</a>
+</div>
+
+<label for="menutoggle" class="overlay"></label>
+
+<div class="checkout">
+  <h2>Checkout</h2>
+  <p>Shop is a demo form data will not be sent</p>
+</div>
+
+<div class="checkout-container">
+  <div class="checkout-left">
+<h3>Account Information</h3>
+<input type="email" placeholder="Email">
+<input type="text" placeholder="Phone Number">
+
+<h3>Shipping Address</h3>
+<input type="text" placeholder="Address">
+<input type="text" placeholder="City">
+<input type="text" placeholder="State/Province">
+<input type="text" placeholder="Zip/Postal Code">
+
+<h3>Country</h3>
+<select>
+  <option>United States</option>
+  <option>Canada</option>
+  <option>India</option>
+</select>
+
+<h3>Billing Address</h3>
+<label>
+  <input type="checkbox"> Use different billing address
+</label>
+  </div>
+  <div class="checkout-right">
+<h3>Payment Method</h3>
+<input type="text" placeholder="Cardholder Name">
+<input type="text" placeholder="Card Number">
+
+<h3>Expiry</h3>
+<div class="row">
+  <select>
+    <option>Jan</option>
+    <option>Feb</option>
+    <option>Mar</option>
+    <option>Apr</option>
+    <option>May</option>
+    <option>Jun</option>
+    <option>Jul</option>
+    <option>Aug</option>
+    <option>Sep</option>
+    <option>Oct</option>
+    <option>Nov</option>
+    <option>Dec</option>
+  </select>
+
+  <select>
+    <option>2016</option>
+    <option>2017</option>
+    <option>2018</option>
+    <option>2019</option>
+    <option>2020</option>
+    <option>2021</option>
+  </select>
+
+  <input type="text" placeholder="CVV">
+</div>
+
+<h3>Order Summary</h3>
+
+<div class="order-box">
+  <span>Men's Tech Shell Full-Zip</span>
+  <span>$200.80</span>
+</div>
+
+<div class="order-total">
+  Total: $200.80
+</div>
+
+<button class="place-order">Place Order</button>
+  </div>
+
+</div>
+
+</body>
+</html>
+
